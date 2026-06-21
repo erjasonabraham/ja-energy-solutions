@@ -3,7 +3,6 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
 <title>JA Energy Solutions</title>
 
 <style>
@@ -12,7 +11,7 @@
 margin:0;
 padding:0;
 box-sizing:border-box;
-font-family:Arial, sans-serif;
+font-family:Arial,sans-serif;
 }
 
 body{
@@ -22,7 +21,10 @@ line-height:1.6;
 header{
 background:#0B3D91;
 color:white;
-padding:20px;
+padding:15px 30px;
+position:sticky;
+top:0;
+z-index:1000;
 }
 
 nav{
@@ -43,11 +45,13 @@ margin-left:20px;
 nav ul li a{
 color:white;
 text-decoration:none;
+font-weight:bold;
 }
 
 .hero{
-height:80vh;
-background:linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),
+min-height:90vh;
+background:
+linear-gradient(rgba(0,0,0,.75),rgba(0,0,0,.75)),
 url('https://images.unsplash.com/photo-1509391366360-2e959784a276');
 background-size:cover;
 background-position:center;
@@ -55,17 +59,30 @@ display:flex;
 justify-content:center;
 align-items:center;
 text-align:center;
-color:white;
 padding:20px;
 }
 
-.hero h1{
-font-size:3rem;
+.hero-content{
+background:rgba(255,255,255,.08);
+backdrop-filter:blur(10px);
+padding:40px;
+border-radius:20px;
+max-width:900px;
+color:white;
 }
 
-.hero p{
-font-size:1.2rem;
-margin:20px 0;
+.hero-logo{
+width:100%;
+max-width:650px;
+height:auto;
+margin-bottom:20px;
+}
+
+.tagline{
+font-size:30px;
+font-weight:bold;
+color:#ffb000;
+margin-bottom:15px;
 }
 
 .btn{
@@ -75,10 +92,16 @@ color:black;
 text-decoration:none;
 border-radius:5px;
 font-weight:bold;
+display:inline-block;
+margin-top:15px;
 }
 
 section{
 padding:60px 10%;
+}
+
+.about{
+background:#f5f5f5;
 }
 
 .services{
@@ -91,10 +114,7 @@ gap:20px;
 padding:25px;
 box-shadow:0 0 10px rgba(0,0,0,.1);
 border-radius:10px;
-}
-
-.about{
-background:#f5f5f5;
+background:white;
 }
 
 .contact{
@@ -102,15 +122,28 @@ background:#0B3D91;
 color:white;
 }
 
-.contact p{
-margin:10px 0;
-}
-
 footer{
 background:#111;
 color:white;
 text-align:center;
 padding:20px;
+}
+
+.whatsapp{
+position:fixed;
+bottom:25px;
+right:25px;
+background:#25D366;
+width:60px;
+height:60px;
+border-radius:50%;
+display:flex;
+justify-content:center;
+align-items:center;
+font-size:30px;
+color:white;
+text-decoration:none;
+box-shadow:0 5px 15px rgba(0,0,0,.3);
 }
 
 </style>
@@ -133,17 +166,23 @@ padding:20px;
 
 <section class="hero">
 
-<div>
+<div class="hero-content">
 
-<h1>JA Energy Solutions</h1>
+<img src="JaEnergySolutions.png"
+alt="JA Energy Solutions"
+class="hero-logo">
 
-<p>Your Trusted Energy Partner</p>
+<div class="tagline">
+Your Trusted Energy Partner
+</div>
 
 <p>
 Powering Homes, Businesses and Industries with Clean Solar Energy.
 </p>
 
-<a href="#contact" class="btn">Get Free Quote</a>
+<a href="#contact" class="btn">
+Get Free Quote
+</a>
 
 </div>
 
@@ -156,11 +195,9 @@ Powering Homes, Businesses and Industries with Clean Solar Energy.
 <br>
 
 <p>
+JA Energy Solutions is committed to delivering reliable, affordable and sustainable solar energy solutions across India.
 
-JA Energy Solutions is committed to delivering reliable, affordable, and sustainable solar energy solutions across India.
-
-We specialize in residential, commercial, and industrial solar installations, helping our customers reduce electricity costs while contributing to a greener future.
-
+We specialize in residential, commercial and industrial solar installations, helping customers reduce electricity costs while contributing to a greener future.
 </p>
 
 </section>
@@ -175,30 +212,22 @@ We specialize in residential, commercial, and industrial solar installations, he
 
 <div class="card">
 <h3>Residential Solar</h3>
-<p>
-Reduce electricity bills and increase energy independence with rooftop solar.
-</p>
+<p>Reduce electricity bills with rooftop solar.</p>
 </div>
 
 <div class="card">
 <h3>Commercial Solar</h3>
-<p>
-Lower operational expenses and improve sustainability.
-</p>
+<p>Lower operational costs and improve sustainability.</p>
 </div>
 
 <div class="card">
 <h3>Industrial Solar</h3>
-<p>
-High-capacity solar systems designed for industrial energy needs.
-</p>
+<p>Large scale solar power systems for industries.</p>
 </div>
 
 <div class="card">
 <h3>Solar Maintenance</h3>
-<p>
-Performance monitoring, cleaning, inspections and AMC support.
-</p>
+<p>Inspection, cleaning and AMC support.</p>
 </div>
 
 </div>
@@ -220,7 +249,8 @@ Performance monitoring, cleaning, inspections and AMC support.
 <br>
 
 <a href="https://wa.me/919920228174"
-class="btn">
+class="btn"
+target="_blank">
 Chat on WhatsApp
 </a>
 
@@ -233,6 +263,12 @@ Chat on WhatsApp
 </p>
 
 </footer>
+
+<a href="https://wa.me/919920228174"
+class="whatsapp"
+target="_blank">
+💬
+</a>
 
 </body>
 </html>
